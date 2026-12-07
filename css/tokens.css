@@ -1,0 +1,88 @@
+/* marco Logico · variables CSS · Sistema v6.1 · Manual v1.1 · generado el 2026-10-15 */
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@200;400;500;600&family=Azeret+Mono:wght@400;500&display=swap');
+/* Respaldo local: si Google Fonts no responde, se usan los archivos de ../fonts/ */
+@font-face { font-family: 'Sora Local'; font-weight: 200; font-style: normal; font-display: swap; src: url('../fonts/sora-latin-200-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Sora Local'; font-weight: 400; font-style: normal; font-display: swap; src: url('../fonts/sora-latin-400-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Sora Local'; font-weight: 500; font-style: normal; font-display: swap; src: url('../fonts/sora-latin-500-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Sora Local'; font-weight: 600; font-style: normal; font-display: swap; src: url('../fonts/sora-latin-600-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Azeret Mono Local'; font-weight: 400; font-style: normal; font-display: swap; src: url('../fonts/azeret-mono-latin-400-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Azeret Mono Local'; font-weight: 500; font-style: normal; font-display: swap; src: url('../fonts/azeret-mono-latin-500-normal.woff2') format('woff2'); }
+:root {
+  /* Color */
+  --ml-ink: #10231C;
+  --ml-paper: #F2EFE7;
+  --ml-surface: #FFFFFF;
+  --ml-line: #DAD5C8;
+  --ml-accent: #1D8A72;
+  --ml-accent-text: #15705D;
+  --ml-muted: #7C8A85;
+  --ml-muted-text: #5E6B65;
+  --ml-body-text: #34473F;
+  --ml-signal: #E2513E;
+  /* ADR-042 (radar): variante AA de la línea radar para botones principales con texto blanco (4,9:1). */
+  --ml-line-radar-accion: #C8412F;
+  --ml-state-verified: #2E8B57;
+  --ml-state-review: #C9A227;
+  --ml-state-rejected: #E2513E;
+  --ml-state-info: #B0541F;
+  --ml-state-pending: #B7C4BE;
+  --ml-line-soft: #E6E1D6;
+  --ml-divider: #EFEBE1;
+  --ml-on-ink-text: #B7C4BE;
+  --ml-line-socialpro: #2E6FB7;
+  --ml-line-academia: #C9A227;
+  --ml-line-labs360: #B0541F;
+  --ml-line-radar: #E2513E;
+  --ml-accent-50: #EDF6F4;
+  --ml-accent-100: #D6EAE6;
+  --ml-accent-200: #B7DAD2;
+  --ml-accent-300: #8EC4B8;
+  --ml-accent-400: #5CAB99;
+  --ml-accent-500: #1D8A72;
+  --ml-accent-600: #1B7763;
+  --ml-accent-700: #186351;
+  --ml-accent-800: #154A3D;
+  /* Tipografía */
+  --ml-font-sans: Sora, "Sora Local", system-ui, sans-serif;
+  --ml-font-mono: "Azeret Mono", "Azeret Mono Local", ui-monospace, monospace;
+  /* Espaciado, tamaños y puntos de quiebre */
+  --ml-space-xs: 4px;
+  --ml-space-sm: 8px;
+  --ml-space-md: 16px;
+  --ml-space-lg: 24px;
+  --ml-space-xl: 40px;
+  --ml-space-2xl: 72px;
+  --ml-bp-sm: 360px;
+  --ml-bp-md: 768px;
+  --ml-bp-lg: 1280px;
+  --ml-bp-xl: 1440px;
+  --ml-touch-target: 44px;
+  --ml-icon-canvas: 48px;
+  --ml-min-logo-digital: 24px;
+  --ml-min-symbol-digital: 16px;
+  --ml-clear-space-factor: 3;
+  /* Radios (juego Suaves por defecto) */
+  --ml-radius-sm: 8px;
+  --ml-radius-md: 12px;
+  --ml-radius-lg: 20px;
+  --ml-radius-pill: 999px;
+  --ml-radius-vivas: 0px;
+  --ml-radius-redondas-sm: 14px;
+  --ml-radius-redondas-md: 22px;
+  --ml-radius-redondas-lg: 34px;
+  --ml-r-sm: var(--ml-radius-sm); --ml-r: var(--ml-radius-md); --ml-r-lg: var(--ml-radius-lg); --ml-pill: var(--ml-radius-pill);
+}
+body { font-family: var(--ml-font-sans); font-weight: 400; color: var(--ml-body-text); background: var(--ml-paper); }
+.ml-display { font-family: var(--ml-font-sans); font-size: 76px; line-height: 76px; font-weight: 200; letter-spacing: -0.045em; }
+.ml-h1 { font-family: var(--ml-font-sans); font-size: 38px; line-height: 42px; font-weight: 600; letter-spacing: -0.035em; }
+.ml-h2 { font-family: var(--ml-font-sans); font-size: 26px; line-height: 28px; font-weight: 500; letter-spacing: -0.025em; }
+.ml-h3 { font-family: var(--ml-font-sans); font-size: 19px; line-height: 24px; font-weight: 500; letter-spacing: -0.015em; }
+.ml-body { font-family: var(--ml-font-sans); font-size: 16px; line-height: 26px; font-weight: 400; }
+.ml-small { font-family: var(--ml-font-sans); font-size: 13px; line-height: 20px; font-weight: 400; }
+.ml-data { font-family: var(--ml-font-mono); font-size: 13px; line-height: 20px; font-weight: 400; }
+.ml-data-label { font-family: var(--ml-font-mono); font-size: 11px; line-height: 16px; font-weight: 500; }
+.ml-print-h1 { font-family: var(--ml-font-sans); font-size: 34px; line-height: 37px; font-weight: 600; letter-spacing: -0.03em; }
+.ml-print-h2 { font-family: var(--ml-font-sans); font-size: 24px; line-height: 27px; font-weight: 500; letter-spacing: -0.02em; }
+.ml-print-h3 { font-family: var(--ml-font-sans); font-size: 17px; line-height: 22px; font-weight: 500; }
+.ml-print-body { font-family: var(--ml-font-sans); font-size: 13px; line-height: 23px; font-weight: 400; }
+/* Regla: la mono es solo para datos; nunca en párrafos. */

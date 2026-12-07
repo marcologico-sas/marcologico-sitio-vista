@@ -1,0 +1,119 @@
+/* marco Logico · navegación: menú móvil, hilo de progreso y revelado. Colores solo por variables --ml-*. */
+
+/* 1. Menú móvil (< 1024 px) */
+@media (max-width: 1023px) {
+  .cabecera__menu { display: inline-flex; align-items: center; }
+  .cabecera__menu[aria-expanded="true"] { background: var(--ml-ink); color: var(--ml-paper); }
+
+  .cabecera__nav { display: none; }
+  .cabecera__nav.es-abierto {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    position: fixed;
+    top: 64px;
+    left: 0;
+    right: 0;
+    background: var(--ml-paper);
+    border-bottom: 1px solid var(--ml-line);
+  }
+  .cabecera__nav.es-abierto a:not(.boton) {
+    display: flex;
+    align-items: center;
+    min-height: 48px;
+    padding: var(--ml-space-md) var(--ml-space-lg);
+    font-size: 16px;
+    line-height: 24px;
+  }
+  .cabecera__nav.es-abierto .boton {
+    display: flex;
+    margin: var(--ml-space-md) var(--ml-space-lg) var(--ml-space-lg);
+  }
+}
+
+/* 2. Hilo de progreso (base: < 1280 px, barra superior) */
+.hilo {
+  position: fixed;
+  top: 64px;
+  left: 0;
+  right: 0;
+  height: 3px;
+  z-index: 49;
+  color: var(--ml-ink);
+  transition: color 200ms cubic-bezier(0.2,0,0,1);
+}
+.hilo.sobre-tinta { color: var(--ml-paper); }
+.hilo a { display: none; }
+.hilo__barra {
+  display: block;
+  width: 100%;
+  height: 3px;
+  background: var(--ml-accent);
+  transform: scaleX(var(--avance, 0));
+  transform-origin: left;
+}
+
+/* Hilo lateral (>= 1280 px): columna de puntos con etiqueta */
+@media (min-width: 1280px) {
+  .hilo {
+    top: 50%;
+    left: var(--ml-space-lg);
+    right: auto;
+    height: auto;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    gap: var(--ml-space-md);
+  }
+  .hilo__barra { display: none; }
+  .hilo a {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    color: inherit;
+    text-decoration: none;
+  }
+  .hilo a::before {
+    content: "";
+    box-sizing: border-box;
+    width: 10px;
+    height: 10px;
+    border: 2px solid currentColor;
+    border-radius: 50%;
+    transition: background-color 200ms cubic-bezier(0.2,0,0,1);
+  }
+  .hilo a.es-actual::before { background: currentColor; }
+  .hilo a span {
+    position: absolute;
+    left: calc(100% + var(--ml-space-xs));
+    top: 50%;
+    transform: translateY(-50%);
+    font-family: var(--ml-font-mono);
+    font-size: 11px;
+    line-height: 16px;
+    white-space: nowrap;
+    color: currentColor;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 200ms cubic-bezier(0.2,0,0,1);
+  }
+  .hilo a:hover span,
+  .hilo a:focus-visible span,
+  .hilo a.es-actual span { opacity: 1; }
+}
+
+/* 3. Revelado de bloques (.js lo añade navegacion.js) */
+.js .revelar {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 320ms cubic-bezier(0.2,0,0,1), transform 320ms cubic-bezier(0.2,0,0,1);
+}
+.js .revelar.es-visible { opacity: 1; transform: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  .js .revelar { transform: none; transition: none; }
+}

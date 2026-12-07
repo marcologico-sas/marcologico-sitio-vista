@@ -1,0 +1,513 @@
+<!doctype html>
+<html lang="es-CO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>marco Logico · Proyectos sociales con evidencia verificable</title>
+<meta name="description" content="marco Logico es una firma consultora en proyectos de desarrollo social. Formulamos, acompañamos y evaluamos con metodología de marco lógico, y construimos Radar, la plataforma que lleva el proyecto de la matriz a la evidencia verificada.">
+<meta name="color-scheme" content="light dark">
+<meta property="og:title" content="marco Logico · Proyectos sociales con evidencia verificable">
+<meta property="og:description" content="Consultoría en proyectos de desarrollo social y Radar, la plataforma que lleva el proyecto de la matriz a la evidencia verificada.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.marcologico.tech/">
+<link rel="icon" type="image/svg+xml" href="assets/logos/avatar-redondo-positivo.svg">
+<script>
+(function(){try{var t=localStorage.getItem('ml-tema')||'sistema';var o=t==='oscuro'||(t!=='claro'&&window.matchMedia('(prefers-color-scheme: dark)').matches);document.documentElement.setAttribute('data-tema',o?'oscuro':'claro');document.documentElement.setAttribute('data-tema-eleccion',t);}catch(e){document.documentElement.setAttribute('data-tema','claro');}})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Prompt:wght@200;600&display=swap">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/tema.css">
+<link rel="stylesheet" href="css/sitio.css">
+<link rel="stylesheet" href="css/navegacion.css">
+<link rel="stylesheet" href="css/vinetas.css">
+</head>
+<body>
+<a class="saltar" href="#problema">Saltar al contenido</a>
+
+<header class="cabecera" id="cabecera">
+  <a class="cabecera__logo" href="#portada" aria-label="marco Logico, ir al inicio">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210.1672 80.625" role="img" aria-hidden="true">
+      <g transform="translate(20.625 20)">
+        <path d="M 0 2.0312 A 37.9688 37.9688 0 0 1 37.9688 40" fill="none" stroke="var(--ml-accent)" stroke-width="2.8125" stroke-linecap="butt"></path>
+        <path d="M 0 15.7812 A 24.2188 24.2188 0 0 1 24.2188 40" fill="none" stroke="var(--ml-ink)" stroke-width="2.8125" stroke-linecap="butt"></path>
+        <circle cx="3.4375" cy="36.5625" r="3.4375" fill="var(--ml-ink)"></circle>
+        <text x="52" y="25.2499" font-family="Prompt, sans-serif" font-size="18" font-weight="200" fill="var(--ml-ink)" xml:space="preserve">marco <tspan font-weight="600">Logico</tspan></text>
+      </g>
+    </svg>
+  </a>
+  <div class="cabecera__lado">
+    <div class="tema" id="tema" role="group" aria-label="Esquema de color">
+      <button type="button" class="tema__boton" data-tema-opcion="claro" aria-pressed="false" title="Esquema claro"><span class="icono" data-icono="tema-claro" aria-hidden="true"></span><span class="solo-lector">Esquema claro</span></button>
+      <button type="button" class="tema__boton" data-tema-opcion="oscuro" aria-pressed="false" title="Esquema oscuro"><span class="icono" data-icono="tema-oscuro" aria-hidden="true"></span><span class="solo-lector">Esquema oscuro</span></button>
+      <button type="button" class="tema__boton" data-tema-opcion="sistema" aria-pressed="false" title="Según el sistema"><span class="icono" data-icono="tema-sistema" aria-hidden="true"></span><span class="solo-lector">Según el sistema</span></button>
+    </div>
+    <button class="cabecera__menu" id="boton-menu" aria-expanded="false" aria-controls="menu">Menú</button>
+    <nav class="cabecera__nav" id="menu" aria-label="Secciones">
+      <a href="#metodo">Método</a>
+      <a href="#radar">Radar</a>
+      <a href="#modulos">Módulos</a>
+      <a href="#firma">La firma</a>
+      <a href="#fundador">Fundador</a>
+      <a class="boton boton--principal" href="#contacto">Conversemos</a>
+    </nav>
+  </div>
+</header>
+
+<nav class="hilo" id="hilo" aria-label="Progreso del recorrido">
+  <span class="hilo__barra" id="hilo-barra"></span>
+  <a href="#portada" data-hilo="portada"><span>Inicio</span></a>
+  <a href="#problema" data-hilo="problema"><span>El problema</span></a>
+  <a href="#metodo" data-hilo="metodo"><span>El método</span></a>
+  <a href="#radar" data-hilo="radar"><span>Radar</span></a>
+  <a href="#modulos" data-hilo="modulos"><span>Módulos</span></a>
+  <a href="#firma" data-hilo="firma"><span>La firma</span></a>
+  <a href="#contacto" data-hilo="contacto"><span>Contacto</span></a>
+</nav>
+
+<main>
+
+<!-- ESCENA 0 · PORTADA (el pueblo bajo el radar) -->
+<section id="portada" class="escena" data-escena="pueblo-portada">
+  <div class="escena__fijo">
+    <canvas class="escena__lienzo" id="lienzo-pueblo-portada" aria-label="Vista en tres dimensiones de un pueblo: iglesia, alcaldía, escuela, hospital, emisora, parque, vías y casas. Un radar lo recorre y va revelando a los profesionales de campo y a los grupos de población que atienden."></canvas>
+    <div class="rotulos" id="rotulos-pueblo-portada" aria-hidden="true"></div>
+    <div class="portada__texto">
+      <p class="etiqueta">CONSULTORÍA · PROYECTOS DE DESARROLLO SOCIAL</p>
+      <h1 class="portada__titulo">Que el impacto que se reporta sea el impacto que ocurrió.</h1>
+      <p class="portada__bajada">Formulamos, acompañamos y evaluamos proyectos sociales con metodología de marco lógico. Y construimos Radar, la plataforma que lleva el proyecto de la matriz a la evidencia verificada.</p>
+      <div class="portada__acciones">
+        <a class="boton boton--principal" href="#contacto">Conversemos</a>
+        <a class="boton boton--contorno" href="#modulos">Conocer Radar</a>
+      </div>
+      <p class="portada__pista" aria-hidden="true">Desliza para recorrer</p>
+    </div>
+    <ul class="leyenda" aria-hidden="true">
+      <li><span class="leyenda__marca leyenda__marca--senal"></span>Profesionales de campo</li>
+      <li><span class="leyenda__marca leyenda__marca--acento"></span>Grupos de población</li>
+    </ul>
+  </div>
+  <div class="escena__pasos">
+    <article class="paso paso--vacio" aria-hidden="true"></article>
+    <article class="paso">
+      <div class="vineta" data-vineta="p-territorio"></div>
+      <p class="etiqueta"><span class="icono" data-icono="territorio" aria-hidden="true"></span>EL TERRITORIO</p>
+      <h2>Un proyecto social ocurre en un pueblo, no en una oficina.</h2>
+      <p>Iglesia, escuela, hospital, alcaldía, emisora, parque, casas. Allí viven las familias, la niñez, los agricultores y las personas con discapacidad que el proyecto atiende.</p>
+    </article>
+    <article class="paso">
+      <div class="vineta" data-vineta="p-evidencia"></div>
+      <p class="etiqueta"><span class="icono" data-icono="evidencia" aria-hidden="true"></span>LA EVIDENCIA</p>
+      <h2>Lo que no se verifica, no cuenta.</h2>
+      <p>Cada profesional de campo deja un rastro: una visita, una sesión, una entrega, con fecha, lugar y responsable. El radar enciende lo que ya tiene soporte.</p>
+    </article>
+    <article class="paso">
+      <div class="vineta" data-vineta="p-confianza"></div>
+      <p class="etiqueta"><span class="icono" data-icono="escudo" aria-hidden="true"></span>NUESTRO OFICIO</p>
+      <h2>Ser la infraestructura de confianza.</h2>
+      <p>Trabajamos entre quienes ejecutan proyectos de desarrollo en territorio y quienes deben rendir cuentas de ellos.</p>
+    </article>
+  </div>
+</section>
+
+<!-- ESCENA 1 · EL PROBLEMA, MISIÓN Y VISIÓN -->
+<section id="problema" class="bloque">
+  <div class="contenedor">
+    <p class="etiqueta revelar">EL PROBLEMA</p>
+    <h2 class="titulo-seccion revelar">Los proyectos sociales se aprueban con una matriz y se cierran con una carrera por las evidencias.</h2>
+    <div class="trio">
+      <article class="tarjeta revelar">
+        <div class="vineta" data-vineta="q-archivo"></div>
+        <div class="tarjeta__cabeza"><span class="icono icono--placa" data-icono="matriz" aria-hidden="true"></span><h3>La matriz se archiva</h3></div>
+        <p>El marco lógico se escribe para ganar la convocatoria y nadie vuelve a abrirlo. Los indicadores quedan sin dueño.</p>
+      </article>
+      <article class="tarjeta revelar">
+        <div class="vineta" data-vineta="q-persecucion"></div>
+        <div class="tarjeta__cabeza"><span class="icono icono--placa" data-icono="evidencia" aria-hidden="true"></span><h3>La evidencia se persigue</h3></div>
+        <p>Listados, fotos y actas viajan por chat y por correo. Al cierre del mes, el equipo deja de atender para salir a buscarlas.</p>
+      </article>
+      <article class="tarjeta revelar">
+        <div class="vineta" data-vineta="q-rompecabezas"></div>
+        <div class="tarjeta__cabeza"><span class="icono icono--placa" data-icono="reporte" aria-hidden="true"></span><h3>El informe se arma a mano</h3></div>
+        <p>Cada informe es un rompecabezas de hojas de cálculo. La supervisión llega y la respuesta depende de la memoria de alguien.</p>
+      </article>
+    </div>
+
+    <div class="duo">
+      <article class="tarjeta tarjeta--grande revelar">
+        <div class="vineta" data-vineta="m-mision"></div>
+        <div class="tarjeta__cabeza"><span class="icono icono--placa" data-icono="meta" aria-hidden="true"></span><p class="etiqueta">NUESTRA MISIÓN</p></div>
+        <p class="tarjeta__cita">Convertir la gestión social, la formación y la innovación tecnológica en evidencia verificable, para que el impacto que se reporta sea siempre el impacto que ocurrió.</p>
+      </article>
+      <article class="tarjeta tarjeta--grande revelar">
+        <div class="vineta" data-vineta="m-vision"></div>
+        <div class="tarjeta__cabeza"><span class="icono icono--placa" data-icono="vista" aria-hidden="true"></span><p class="etiqueta">NUESTRA VISIÓN</p></div>
+        <p class="tarjeta__cita">Ser la infraestructura de confianza entre quienes ejecutan proyectos de desarrollo en territorio y quienes deben rendir cuentas de ellos.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ESCENA 2 · EL MÉTODO (la escalera de resultados) -->
+<section id="metodo" class="escena" data-escena="escalera">
+  <div class="escena__fijo">
+    <canvas class="escena__lienzo" id="lienzo-escalera" aria-label="La matriz de marco lógico como una escalera de cuatro terrazas: actividades, componentes, propósito y fin. Una gestora sube de una terraza a la siguiente cuando se abre la puerta de los supuestos."></canvas>
+    <div class="rotulos" id="rotulos-escalera" aria-hidden="true"></div>
+    <div class="matriz__rotulo" aria-hidden="true">
+      <span class="etiqueta">NIVEL</span>
+      <strong id="matriz-nivel">La matriz</strong>
+      <span class="dato" id="matriz-cuenta"></span>
+    </div>
+  </div>
+  <div class="escena__pasos">
+    <article class="paso">
+      <div class="vineta" data-vineta="e-matriz"></div>
+      <p class="etiqueta"><span class="icono" data-icono="matriz" aria-hidden="true"></span>EL MÉTODO</p>
+      <h2>La matriz de marco lógico, de abajo hacia arriba.</h2>
+      <p>Es nuestra herramienta de base y la razón del nombre. Cuatro niveles encadenados: si se cumple uno, y sus supuestos se sostienen, se logra el siguiente.</p>
+    </article>
+    <article class="paso" data-nivel="0">
+      <div class="vineta" data-vineta="e-actividades"></div>
+      <p class="etiqueta"><span class="icono" data-icono="calendario" aria-hidden="true"></span>NIVEL 1 · ACTIVIDADES</p>
+      <h2>Lo que el equipo hace.</h2>
+      <p>Talleres, visitas, entregas. Cada actividad con responsable, fecha y presupuesto. Aquí nace la evidencia.</p>
+    </article>
+    <article class="paso" data-nivel="1">
+      <div class="vineta" data-vineta="e-componentes"></div>
+      <p class="etiqueta"><span class="icono" data-icono="paquete" aria-hidden="true"></span>NIVEL 2 · COMPONENTES</p>
+      <h2>Lo que el proyecto entrega.</h2>
+      <p>Los productos y servicios terminados: familias acompañadas, equipos formados, instrumentos aplicados.</p>
+    </article>
+    <article class="paso" data-nivel="2">
+      <div class="vineta" data-vineta="e-proposito"></div>
+      <p class="etiqueta"><span class="icono" data-icono="brote" aria-hidden="true"></span>NIVEL 3 · PROPÓSITO</p>
+      <h2>Lo que cambia en las personas.</h2>
+      <p>El resultado directo de usar lo entregado. Es el compromiso central del proyecto y se mide con indicadores, no con opiniones.</p>
+    </article>
+    <article class="paso" data-nivel="3">
+      <div class="vineta" data-vineta="e-fin"></div>
+      <p class="etiqueta"><span class="icono" data-icono="sol" aria-hidden="true"></span>NIVEL 4 · FIN</p>
+      <h2>A qué transformación contribuye.</h2>
+      <p>El objetivo de desarrollo al que el proyecto aporta. No depende solo de él, y por eso se nombra con honestidad.</p>
+    </article>
+    <article class="paso" data-nivel="4">
+      <div class="vineta" data-vineta="e-horizontal"></div>
+      <p class="etiqueta"><span class="icono" data-icono="indicador" aria-hidden="true"></span>LA LÓGICA HORIZONTAL</p>
+      <h2>Cada nivel se demuestra.</h2>
+      <p>Indicador, medio de verificación y supuesto. Tres columnas que convierten una intención en algo que se puede auditar.</p>
+    </article>
+  </div>
+</section>
+
+<!-- ESCENA 3 · RADAR -->
+<section id="radar" class="escena" data-escena="tablero">
+  <div class="escena__fijo">
+    <canvas class="escena__lienzo" id="lienzo-tablero" aria-label="Hojas de papel desordenadas vuelan y se acomodan hasta formar un tablero con barras de avance y semáforos."></canvas>
+  </div>
+  <div class="escena__pasos">
+    <article class="paso paso--marca">
+      <div class="vineta" data-vineta="r-plataforma"></div>
+      <svg class="logo-radar" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 159.0004 80.625" role="img" aria-label="Radar">
+        <g transform="translate(20.625 20)">
+          <path d="M 0 2.0312 A 37.9688 37.9688 0 0 1 37.9688 40" fill="none" stroke="var(--ml-line-radar)" stroke-width="2.8125" stroke-linecap="butt"></path>
+          <path d="M 0 15.7812 A 24.2188 24.2188 0 0 1 24.2188 40" fill="none" stroke="var(--ml-ink)" stroke-width="2.8125" stroke-linecap="butt"></path>
+          <circle cx="3.4375" cy="36.5625" r="3.4375" fill="var(--ml-line-radar)"></circle>
+          <text x="52" y="29.1877" font-family="Prompt, sans-serif" font-size="24" font-weight="600" letter-spacing="-0.48" fill="var(--ml-ink)">Radar</text>
+        </g>
+      </svg>
+      <h2>Del marco lógico a la evidencia verificada y el informe firmado, sin salir de la plataforma.</h2>
+      <p>Radar es la plataforma que desarrollamos para gestionar el ciclo completo de un proyecto social: identificar, diseñar, planificar, monitorear, evaluar y cerrar.</p>
+    </article>
+    <article class="paso">
+      <div class="vineta" data-vineta="r-formular"></div>
+      <p class="etiqueta"><span class="icono" data-icono="plazo" aria-hidden="true"></span>BENEFICIO 1</p>
+      <h2>Formular en horas, no en semanas.</h2>
+      <p>La matriz se construye en pantalla y se revisa sola antes de aprobarse: coherencia entre niveles, indicadores sin meta, supuestos faltantes.</p>
+    </article>
+    <article class="paso">
+      <div class="vineta" data-vineta="r-evidencia"></div>
+      <p class="etiqueta"><span class="icono" data-icono="verificado" aria-hidden="true"></span>BENEFICIO 2</p>
+      <h2>Evidencia que resiste auditoría.</h2>
+      <p>Cada soporte queda con fecha, lugar y responsable, y vinculado a la actividad y al indicador que respalda.</p>
+    </article>
+    <article class="paso">
+      <div class="vineta" data-vineta="r-semaforo"></div>
+      <p class="etiqueta"><span class="icono" data-icono="pulso" aria-hidden="true"></span>BENEFICIO 3</p>
+      <h2>Indicadores vivos.</h2>
+      <p>El semáforo se calcula contra la meta esperada a la fecha. Un indicador al 40 % en el mes 2 de 12 está bien; al 40 % en el mes 10 está en riesgo.</p>
+    </article>
+    <article class="paso">
+      <div class="vineta" data-vineta="r-informe"></div>
+      <p class="etiqueta"><span class="icono" data-icono="reporte" aria-hidden="true"></span>BENEFICIO 4</p>
+      <h2>El informe se genera, no se redacta.</h2>
+      <p>Los cortes de seguimiento terminan en decisiones y en un informe listo para firmar, armado con lo que ya está verificado.</p>
+    </article>
+  </div>
+</section>
+
+<!-- MÓDULOS DE RADAR -->
+<section id="modulos" class="bloque">
+  <div class="contenedor">
+    <p class="etiqueta revelar">RADAR · MÓDULO POR MÓDULO</p>
+    <h2 class="titulo-seccion revelar">Dieciséis módulos para el ciclo completo del proyecto.</h2>
+    <div class="cifras">
+      <div class="cifra revelar"><span class="cifra__valor" data-contar="16">16</span><span class="cifra__rotulo">módulos en el diseño de la plataforma</span></div>
+      <div class="cifra revelar"><span class="cifra__valor" data-contar="807">807</span><span class="cifra__rotulo">pruebas automáticas, ninguna fallida</span></div>
+      <div class="cifra revelar"><span class="cifra__valor" data-contar="10">10</span><span class="cifra__rotulo">roles, cada uno ve lo que le corresponde</span></div>
+      <div class="cifra revelar"><span class="cifra__valor" data-contar="3">3</span><span class="cifra__rotulo">anillos de aislamiento entre organizaciones</span></div>
+    </div>
+    <p class="nota revelar">Medición automática del repositorio de Radar, noviembre de 2026.</p>
+
+    <div class="modulos">
+      <article class="ficha revelar">
+        <div class="vineta" data-vineta="mod-m01"></div>
+        <div class="ficha__cabeza"><span class="icono icono--placa" data-icono="identidad" aria-hidden="true"></span><span class="dato">M01</span><span class="estado estado--listo">Disponible</span></div>
+        <h3>Identidad</h3>
+        <p>Cada persona entra con su cuenta y su rol. La organización define quién es quién.</p>
+      </article>
+      <article class="ficha revelar">
+        <div class="vineta" data-vineta="mod-m02"></div>
+        <div class="ficha__cabeza"><span class="icono icono--placa" data-icono="escudo" aria-hidden="true"></span><span class="dato">M02</span><span class="estado estado--listo">Disponible</span></div>
+        <h3>Administración y auditoría</h3>
+        <p>Usuarios, permisos y una bitácora que registra quién hizo qué y cuándo.</p>
+      </article>
+      <article class="ficha revelar">
+        <div class="vineta" data-vineta="mod-m03"></div>
+        <div class="ficha__cabeza"><span class="icono icono--placa" data-icono="matriz" aria-hidden="true"></span><span class="dato">M03</span><span class="estado estado--listo">Disponible</span></div>
+        <h3>Formulación con marco lógico</h3>
+        <p>Árbol de problemas, árbol de objetivos y matriz, con revisión de coherencia antes de aprobar.</p>
+      </article>
+      <article class="ficha revelar">
+        <div class="vineta" data-vineta="mod-m03p"></div>
+        <div class="ficha__cabeza"><span class="icono icono--placa" data-icono="programa" aria-hidden="true"></span><span class="dato">M03P</span><span class="estado estado--obra">En construcción</span></div>
+        <h3>Programas estandarizados</h3>
+        <p>Radar lee el manual operativo de un programa y propone componentes, roles y tareas, con la cita y la página de origen.</p>
+      </article>
+      <article class="ficha revelar">
+        <div class="vineta" data-vineta="mod-m04"></div>
+        <div class="ficha__cabeza"><span class="icono icono--placa" data-icono="tablero" aria-hidden="true"></span><span class="dato">M04</span><span class="estado estado--listo">Disponible</span></div>
+        <h3>Planificación</h3>
+        <p>El plan operativo como tablero de tareas: qué hace cada profesional esta semana.</p>
+      </article>
+      <article class="ficha revelar">
+        <div class="vineta" data-vineta="mod-m05"></div>
+        <div class="ficha__cabeza"><span class="icono icono--placa" data-icono="indicador" aria-hidden="true"></span><span class="dato">M05</span><span class="estado estado--listo">Disponible</span></div>
+        <h3>Indicadores</h3>
+        <p>Cada indicador con su ficha técnica, su meta y su medio de verificación.</p>
+      </article>
+      <article class="ficha revelar">
+        <div class="vineta" data-vineta="mod-m06"></div>
+        <div class="ficha__cabeza"><span class="icono icono--placa" data-icono="pulso" aria-hidden="true"></span><span class="dato">M06</span><span class="estado estado--listo">Disponible</span></div>
+        <h3>Seguimiento y evaluación</h3>
+        <p>Semáforos, alertas y cortes de seguimiento que terminan en decisiones.</p>
+      </article>
+      <article class="ficha revelar">
+        <div class="vineta" data-vineta="mod-m07"></div>
+        <div class="ficha__cabeza"><span class="icono icono--placa" data-icono="familia" aria-hidden="true"></span><span class="dato">M07</span><span class="estado estado--listo">Disponible</span></div>
+        <h3>Participantes</h3>
+        <p>Personas, familias y grupos atendidos, con sus sesiones y valoraciones.</p>
+      </article>
+      <article class="ficha revelar">
+        <div class="vineta" data-vineta="mod-m08"></div>
+        <div class="ficha__cabeza"><span class="icono icono--placa" data-icono="evidencia" aria-hidden="true"></span><span class="dato">M08</span><span class="estado estado--listo">Disponible</span></div>
+        <h3>Evidencias</h3>
+        <p>Carga, vínculo y verificación de soportes, visibles para el auditor sin pedirlos por correo.</p>
+      </article>
+      <article class="ficha revelar">
+        <div class="vineta" data-vineta="mod-m09"></div>
+        <div class="ficha__cabeza"><span class="icono icono--placa" data-icono="reporte" aria-hidden="true"></span><span class="dato">M09</span><span class="estado estado--listo">Disponible</span></div>
+        <h3>Reportería</h3>
+        <p>Informes tipificados e imprimibles, armados con los datos ya verificados.</p>
+      </article>
+      <article class="ficha revelar">
+        <div class="vineta" data-vineta="mod-m10"></div>
+        <div class="ficha__cabeza"><span class="icono icono--placa" data-icono="analitica" aria-hidden="true"></span><span class="dato">M10</span><span class="estado estado--listo">Disponible</span></div>
+        <h3>Analítica</h3>
+        <p>El portafolio completo en una vista: avance, plazo y presupuesto de cada proyecto.</p>
+      </article>
+      <article class="ficha revelar">
+        <div class="vineta" data-vineta="mod-m11"></div>
+        <div class="ficha__cabeza"><span class="icono icono--placa" data-icono="ia" aria-hidden="true"></span><span class="dato">M11</span><span class="estado estado--obra">En construcción</span></div>
+        <h3>Inteligencia artificial asistida</h3>
+        <p>Un asistente que advierte en vez de inventar, siempre con una persona que decide.</p>
+      </article>
+      <article class="ficha revelar">
+        <div class="vineta" data-vineta="mod-m12"></div>
+        <div class="ficha__cabeza"><span class="icono icono--placa" data-icono="campo" aria-hidden="true"></span><span class="dato">M12</span><span class="estado estado--obra">En construcción</span></div>
+        <h3>App de campo</h3>
+        <p>Registrar sesiones y evidencias desde el teléfono, incluso sin señal, y sincronizar al volver.</p>
+      </article>
+      <article class="ficha revelar">
+        <div class="vineta" data-vineta="mod-m13"></div>
+        <div class="ficha__cabeza"><span class="icono icono--placa" data-icono="integracion" aria-hidden="true"></span><span class="dato">M13</span><span class="estado estado--obra">En construcción</span></div>
+        <h3>Integraciones</h3>
+        <p>Importación desde hojas de cálculo y conexión con otros sistemas de la organización.</p>
+      </article>
+      <article class="ficha revelar">
+        <div class="vineta" data-vineta="mod-m14"></div>
+        <div class="ficha__cabeza"><span class="icono icono--placa" data-icono="cuenta" aria-hidden="true"></span><span class="dato">M14</span><span class="estado estado--obra">En construcción</span></div>
+        <h3>Cuentas y planes</h3>
+        <p>Cada organización administra su propio espacio, su plan y su facturación.</p>
+      </article>
+      <article class="ficha revelar">
+        <div class="vineta" data-vineta="mod-m15"></div>
+        <div class="ficha__cabeza"><span class="icono icono--placa" data-icono="convocatoria" aria-hidden="true"></span><span class="dato">M15</span><span class="estado estado--listo">Disponible</span></div>
+        <h3>Convocatorias</h3>
+        <p>Convocatorias y licitaciones en un solo lugar, enlazadas con los proyectos que nacen de ellas.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- LA FIRMA Y EL FUNDADOR -->
+<section id="firma" class="bloque">
+  <div class="contenedor">
+    <p class="etiqueta revelar">LA FIRMA</p>
+    <h2 class="titulo-seccion revelar">No entregamos solo recomendaciones: entregamos productos operativos.</h2>
+    <p class="entrada revelar">marco Logico trabaja en la intersección entre la ingeniería de proyectos, el análisis riguroso de datos y la sensibilidad humanista. Acompañamos a organizaciones sociales, operadores de programas públicos, alcaldías y empresas con responsabilidad social.</p>
+    <div class="trio lineas">
+      <article class="tarjeta linea linea--socialpro revelar">
+        <div class="vineta" data-vineta="l-socialpro"></div>
+        <div class="tarjeta__cabeza"><svg class="linea__isotipo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 258 258" aria-hidden="true"><g transform="translate(66 64)"><path d="M 0 6.5 A 121.5 121.5 0 0 1 121.5 128" fill="none" stroke="var(--ml-line-socialpro)" stroke-width="9" stroke-linecap="butt"></path><path d="M 0 50.5 A 77.5 77.5 0 0 1 77.5 128" fill="none" stroke="var(--ml-ink)" stroke-width="9" stroke-linecap="butt"></path><circle cx="11" cy="117" r="11" fill="var(--ml-ink)"></circle></g></svg><span class="icono icono--placa" data-icono="proyecto" aria-hidden="true"></span></div>
+        <h3>socialPRO</h3>
+        <p class="linea__lema">Estrategia y planeación</p>
+        <ul>
+          <li><span class="icono" data-icono="diagnostico" aria-hidden="true"></span>Diagnósticos participativos y línea base</li>
+          <li><span class="icono" data-icono="matriz" aria-hidden="true"></span>Formulación de proyectos con marco lógico</li>
+          <li><span class="icono" data-icono="indicador" aria-hidden="true"></span>Seguimiento y evaluación de indicadores</li>
+          <li><span class="icono" data-icono="grupo" aria-hidden="true"></span>Programas de responsabilidad social y mapeo de grupos de interés</li>
+        </ul>
+      </article>
+      <article class="tarjeta linea linea--academia revelar">
+        <div class="vineta" data-vineta="l-academia"></div>
+        <div class="tarjeta__cabeza"><svg class="linea__isotipo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 258 258" aria-hidden="true"><g transform="translate(66 64)"><path d="M 0 6.5 A 121.5 121.5 0 0 1 121.5 128" fill="none" stroke="var(--ml-line-academia)" stroke-width="9" stroke-linecap="butt"></path><path d="M 0 50.5 A 77.5 77.5 0 0 1 77.5 128" fill="none" stroke="var(--ml-ink)" stroke-width="9" stroke-linecap="butt"></path><circle cx="11" cy="117" r="11" fill="var(--ml-ink)"></circle></g></svg><span class="icono icono--placa" data-icono="formacion" aria-hidden="true"></span></div>
+        <h3>academia+</h3>
+        <p class="linea__lema">Formación</p>
+        <ul>
+          <li><span class="icono" data-icono="grupo" aria-hidden="true"></span>Cualificación de equipos técnicos y psicosociales</li>
+          <li><span class="icono" data-icono="programa" aria-hidden="true"></span>Formación en formulación y seguimiento de proyectos</li>
+          <li><span class="icono" data-icono="corazon" aria-hidden="true"></span>Educación socioemocional y salud mental en entornos educativos</li>
+        </ul>
+      </article>
+      <article class="tarjeta linea linea--labs revelar">
+        <div class="vineta" data-vineta="l-labs"></div>
+        <div class="tarjeta__cabeza"><svg class="linea__isotipo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 258 258" aria-hidden="true"><g transform="translate(66 64)"><path d="M 0 6.5 A 121.5 121.5 0 0 1 121.5 128" fill="none" stroke="var(--ml-line-labs360)" stroke-width="9" stroke-linecap="butt"></path><path d="M 0 50.5 A 77.5 77.5 0 0 1 77.5 128" fill="none" stroke="var(--ml-ink)" stroke-width="9" stroke-linecap="butt"></path><circle cx="11" cy="117" r="11" fill="var(--ml-ink)"></circle></g></svg><span class="icono icono--placa" data-icono="pantalla" aria-hidden="true"></span></div>
+        <h3>labs360°</h3>
+        <p class="linea__lema">Innovación tecnológica</p>
+        <ul>
+          <li><span class="icono" data-icono="cargar" aria-hidden="true"></span>Instrumentos de medición y captura de datos</li>
+          <li><span class="icono" data-icono="campo" aria-hidden="true"></span>Empoderamiento tecnológico de equipos sociales</li>
+          <li><span class="icono" data-icono="radar" aria-hidden="true"></span>Radar, nuestra plataforma de gestión de proyectos</li>
+        </ul>
+      </article>
+    </div>
+    <div class="valores">
+      <article class="tarjeta tarjeta--valor revelar">
+        <div class="vineta" data-vineta="v-rigor"></div>
+        <div class="tarjeta__cabeza"><span class="icono icono--placa" data-icono="balanza" aria-hidden="true"></span><h3>Rigor técnico</h3></div>
+        <p>Metodologías precisas y verificables.</p>
+      </article>
+      <article class="tarjeta tarjeta--valor revelar">
+        <div class="vineta" data-vineta="v-innovacion"></div>
+        <div class="tarjeta__cabeza"><span class="icono icono--placa" data-icono="ia" aria-hidden="true"></span><h3>Innovación con propósito</h3></div>
+        <p>Tecnología accesible, al servicio del proyecto.</p>
+      </article>
+      <article class="tarjeta tarjeta--valor revelar">
+        <div class="vineta" data-vineta="v-humanista"></div>
+        <div class="tarjeta__cabeza"><span class="icono icono--placa" data-icono="corazon" aria-hidden="true"></span><h3>Sensibilidad humanista</h3></div>
+        <p>Detrás de cada dato hay una persona.</p>
+      </article>
+      <article class="tarjeta tarjeta--valor revelar">
+        <div class="vineta" data-vineta="v-honestidad"></div>
+        <div class="tarjeta__cabeza"><span class="icono icono--placa" data-icono="verificado" aria-hidden="true"></span><h3>Honestidad técnica</h3></div>
+        <p>Decimos lo que el dato permite decir.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="fundador" class="bloque bloque--franja">
+  <div class="contenedor fundador">
+    <div class="fundador__perfil">
+      <p class="etiqueta revelar">FUNDADOR Y DIRECTOR EJECUTIVO</p>
+      <h2 class="titulo-seccion revelar">David E. Jiménez</h2>
+      <p class="entrada revelar">Psicólogo y especialista en Responsabilidad Social Empresarial de la Universidad del Norte. Fundó marco Logico en 2021 y es el creador de Radar.</p>
+      <p class="revelar">Antes de dirigir una firma pasó más de una década en territorio: como gestor territorial, como profesional psicosocial y como asesor metodológico de equipos que acompañan familias, niñez y juventud en el Caribe colombiano. Radar nace de ahí: de haber sido la persona que perseguía las evidencias.</p>
+      <div class="cifras cifras--tres">
+        <div class="cifra revelar"><span class="icono" data-icono="familia" aria-hidden="true"></span><span class="cifra__valor"><span class="cifra__signo">+</span><span data-contar="1200">1.200</span></span><span class="cifra__rotulo">familias acompañadas</span></div>
+        <div class="cifra revelar"><span class="icono" data-icono="territorio" aria-hidden="true"></span><span class="cifra__valor"><span class="cifra__signo">+</span><span data-contar="60">60</span></span><span class="cifra__rotulo">territorios como gestor territorial</span></div>
+        <div class="cifra revelar"><span class="icono" data-icono="formacion" aria-hidden="true"></span><span class="cifra__valor"><span class="cifra__signo">+</span><span data-contar="400">400</span></span><span class="cifra__rotulo">jóvenes formados</span></div>
+      </div>
+      <a class="boton boton--contorno revelar" href="https://www.linkedin.com/in/david-jimenez-8125ab37/" target="_blank" rel="noopener">Ver perfil en LinkedIn</a>
+    </div>
+    <ol class="trayecto" aria-label="Trayectoria profesional">
+      <li class="revelar"><span class="dato">2010</span><div><h3>Psicólogo, Universidad del Norte</h3><p>Primeros años entre la atención clínica y la investigación social aplicada.</p></div></li>
+      <li class="revelar"><span class="dato">2012</span><div><h3>Especialista en Responsabilidad Social Empresarial</h3><p>Universidad del Norte. Analista de investigación en consultoría.</p></div></li>
+      <li class="revelar"><span class="dato">2013</span><div><h3>Gestor territorial</h3><p>Organización Internacional para las Migraciones. Trabajo en más de 60 territorios.</p></div></li>
+      <li class="revelar"><span class="dato">2017</span><div><h3>Profesional del área social</h3><p>Acompañamiento psicosocial a niñez y familias en fundaciones del Atlántico.</p></div></li>
+      <li class="revelar"><span class="dato">2019</span><div><h3>Asesor psicosocial y metodológico</h3><p>Asistencia técnica a equipos de programas de acompañamiento familiar y de juventud.</p></div></li>
+      <li class="revelar trayecto__hito"><span class="dato">2021</span><div><h3>Funda marco Logico</h3><p>Barranquilla. Una firma para unir método, datos y trabajo de campo.</p></div></li>
+      <li class="revelar trayecto__hito"><span class="dato">2026</span><div><h3>Radar</h3><p>La plataforma que convierte esa experiencia en producto.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<!-- CIERRE (el pueblo completo) -->
+<section id="contacto" class="escena escena--cierre" data-escena="pueblo-cierre">
+  <div class="escena__fijo">
+    <canvas class="escena__lienzo" id="lienzo-pueblo-cierre" aria-label="El pueblo completo, ya recorrido por el radar, con todos sus profesionales de campo y grupos de población visibles."></canvas>
+    <div class="rotulos" id="rotulos-pueblo-cierre" aria-hidden="true"></div>
+    <div class="cierre__texto">
+      <p class="etiqueta">CONVERSEMOS</p>
+      <h2 class="cierre__titulo">Que la próxima supervisión te encuentre con todo verificado.</h2>
+      <p>Cuéntanos qué proyecto tienes entre manos. Te respondemos con una propuesta de acompañamiento o con una demostración de Radar.</p>
+      <div class="portada__acciones">
+        <a class="boton boton--principal" href="mailto:gerencia@marcologico.com.co?subject=Quiero%20conversar%20con%20marco%20Logico">Escribir a gerencia@marcologico.com.co</a>
+        <a class="boton boton--contorno" href="https://www.linkedin.com/in/david-jimenez-8125ab37/" target="_blank" rel="noopener">LinkedIn de David E. Jiménez</a>
+      </div>
+    </div>
+  </div>
+  <div class="escena__espacio" style="--pantallas:1"></div>
+</section>
+
+</main>
+
+<footer class="pie">
+  <div class="contenedor pie__rejilla">
+    <svg class="pie__logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210.1672 80.625" role="img" aria-label="marco Logico">
+      <g transform="translate(20.625 20)">
+        <path d="M 0 2.0312 A 37.9688 37.9688 0 0 1 37.9688 40" fill="none" stroke="var(--ml-accent)" stroke-width="2.8125" stroke-linecap="butt"></path>
+        <path d="M 0 15.7812 A 24.2188 24.2188 0 0 1 24.2188 40" fill="none" stroke="var(--ml-ink)" stroke-width="2.8125" stroke-linecap="butt"></path>
+        <circle cx="3.4375" cy="36.5625" r="3.4375" fill="var(--ml-ink)"></circle>
+        <text x="52" y="25.2499" font-family="Prompt, sans-serif" font-size="18" font-weight="200" fill="var(--ml-ink)" xml:space="preserve">marco <tspan font-weight="600">Logico</tspan></text>
+      </g>
+    </svg>
+    <div>
+      <p>marco Logico S.A.S. · Barranquilla, Colombia</p>
+      <p class="dato">NIT 901481348-9</p>
+      <p><a href="mailto:gerencia@marcologico.com.co">gerencia@marcologico.com.co</a></p>
+    </div>
+    <div class="pie__avisos">
+      <p>marco Logico es una firma independiente. No tiene vínculo institucional con el ICBF ni con otras entidades públicas, y no actúa en su nombre.</p>
+      <p>Las ilustraciones de esta página son representaciones, no pantallas de Radar. Los módulos señalados como en construcción aún no están disponibles.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="vendor/gsap.min.js" defer></script>
+<script src="vendor/ScrollTrigger.min.js" defer></script>
+<script src="vendor/three.min.js" defer></script>
+<script src="js/iconos.js" defer></script>
+<script src="js/nucleo.js" defer></script>
+<script src="js/vinetas.js" defer></script>
+<script src="js/vinetas-pasos.js" defer></script>
+<script src="js/vinetas-modulos-a.js" defer></script>
+<script src="js/vinetas-modulos-b.js" defer></script>
+<script src="js/vinetas-firma.js" defer></script>
+<script src="js/navegacion.js" defer></script>
+<script src="js/escena-pueblo.js" defer></script>
+<script src="js/escena-escalera.js" defer></script>
+<script src="js/escena-tablero.js" defer></script>
+</body>
+</html>

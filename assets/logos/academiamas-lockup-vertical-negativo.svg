@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 161.0223 130.802" width="2048" height="1664">
+<rect width="161.0223" height="130.802" fill="#10231C"></rect>
+<g transform="translate(23.7188 23)">
+<path d="M 0 2.3359 A 43.6641 43.6641 0 0 1 43.6641 46" fill="none" stroke="#C9A227" stroke-width="3.2344" stroke-linecap="butt"></path>
+<path d="M 0 18.1484 A 27.8516 27.8516 0 0 1 27.8516 46" fill="none" stroke="#F2EFE7" stroke-width="3.2344" stroke-linecap="butt"></path>
+<circle cx="3.9531" cy="42.0469" r="3.9531" fill="#F2EFE7"></circle>
+<text x="0" y="84.0832" font-family="Prompt, sans-serif" font-size="24" font-weight="200" letter-spacing="-0.48" fill="#F2EFE7">academia<tspan font-weight="700">+</tspan></text>
+</g>
+</svg>

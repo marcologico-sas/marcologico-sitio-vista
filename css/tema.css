@@ -1,0 +1,50 @@
+/* marco Logico · esquema claro y oscuro. Valores del tema oscuro tomados de la plataforma Radar
+   (apps/web/src/estilos/tokens.css, bloque data-tema='oscuro'). Único archivo, junto con tokens.css,
+   donde se permiten valores de color escritos. */
+:root {
+  color-scheme: light;
+  --ml-tinte: var(--ml-accent-50);
+  --ml-tinte-fuerte: var(--ml-accent-100);
+  --ml-boton: var(--ml-accent-text);
+  --ml-boton-activo: var(--ml-accent-800);
+  --ml-boton-texto: var(--ml-surface);
+  --ml-marca-texto: var(--ml-accent-text);
+  --ml-cielo: #E9E5DA;
+  --ml-suelo: #E3DED1;
+  --ml-muro: #FBFAF6;
+  --ml-techo: #8A9A94;
+  --ml-via: #CFC9BA;
+  --ml-verde: #B7DAD2;
+  --ml-copa: #1B7763;
+}
+:root[data-tema='oscuro'] {
+  color-scheme: dark;
+  --ml-paper: #0E1816;
+  --ml-surface: #15221E;
+  --ml-ink: #EDF3F0;
+  --ml-body-text: #C5D3CD;
+  --ml-muted-text: #91A39C;
+  --ml-muted: #6B7C76;
+  --ml-line: #2C3D37;
+  --ml-line-soft: #22322D;
+  --ml-divider: #1B2A25;
+  --ml-accent: #2BA88C;
+  --ml-accent-text: #5CAB99;
+  --ml-signal: #EB6A58;
+  --ml-line-radar: #EB6A58;
+  --ml-state-verified: #4FB37C;
+  --ml-state-review: #D9B544;
+  --ml-tinte: #13251F;
+  --ml-tinte-fuerte: #1B3B33;
+  --ml-boton: #5CAB99;
+  --ml-boton-activo: #8EC4B8;
+  --ml-boton-texto: #0E1816;
+  --ml-marca-texto: #8EC4B8;
+  --ml-cielo: #0E1816;
+  --ml-suelo: #13201C;
+  --ml-muro: #2A3B35;
+  --ml-techo: #4A5E57;
+  --ml-via: #22322D;
+  --ml-verde: #1B3B33;
+  --ml-copa: #2BA88C;
+}

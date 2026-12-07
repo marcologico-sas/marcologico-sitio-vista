@@ -1,0 +1,82 @@
+/* marco Logico · viñetas animadas (ver js/vinetas.js). Lienzo SVG 240 × 120. */
+.vineta { position: relative; aspect-ratio: 2 / 1; background: var(--ml-tinte); border-radius: var(--ml-radius-sm); overflow: hidden; transition: background-color 320ms cubic-bezier(0.2,0,0,1); }
+.paso .vineta { aspect-ratio: auto; height: 116px; }
+.tarjeta--valor .vineta { aspect-ratio: 5 / 2; }
+.vineta > svg { width: 100%; height: 100%; display: block; fill: none; stroke: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+
+/* Color: trazo */
+.v-t { stroke: var(--ml-ink); }
+.v-a { stroke: var(--ml-accent); }
+.v-s { stroke: var(--ml-signal); }
+.v-l { stroke: var(--ml-muted); }
+.v-sobre { stroke: var(--ml-surface); stroke-width: 2.5; fill: none; }
+/* Color: relleno */
+.v-tf { fill: var(--ml-ink); }
+.v-af { fill: var(--ml-accent); }
+.v-a2f { fill: var(--ml-accent-300); }
+.v-sf { fill: var(--ml-signal); }
+.v-lf { fill: var(--ml-muted); }
+.v-f { fill: var(--ml-surface); }
+.v-p { fill: var(--ml-paper); }
+.v-tinte { fill: var(--ml-tinte-fuerte); }
+.v-okf { fill: var(--ml-state-verified); }
+.v-revf { fill: var(--ml-state-review); }
+.v-fino { stroke-width: 1.5; }
+.v-grueso { stroke-width: 4; }
+.v-punteado { stroke-dasharray: 3 5; }
+/* Íconos del juego de Radar dentro de una viñeta */
+.v-ic-t { color: var(--ml-ink); }
+.v-ic-a { color: var(--ml-accent); }
+.v-ic-s { color: var(--ml-signal); }
+.v-ic-l { color: var(--ml-muted); }
+
+/* Origen de transformación (caja del propio elemento) */
+.v-o-c, .v-o-si, .v-o-sd, .v-o-sc, .v-o-ii, .v-o-id, .v-o-ic, .v-o-ci, .v-girar, .v-latir { transform-box: fill-box; }
+.v-o-c, .v-girar, .v-latir { transform-origin: center; }
+.v-o-si { transform-origin: left top; }
+.v-o-sd { transform-origin: right top; }
+.v-o-sc { transform-origin: center top; }
+.v-o-ii { transform-origin: left bottom; }
+.v-o-id { transform-origin: right bottom; }
+.v-o-ic { transform-origin: center bottom; }
+.v-o-ci { transform-origin: left center; }
+
+/* Animaciones. Variables: --t duración, --d retraso, --dx / --dy desplazamiento, --ang ángulo. */
+@keyframes v-ir { from { transform: translate(0, 0); } to { transform: translate(var(--dx, 0px), var(--dy, 0px)); } }
+@keyframes v-saltar { from { transform: translateY(0); } to { transform: translateY(var(--dy, -6px)); } }
+@keyframes v-girar { to { transform: rotate(360deg); } }
+@keyframes v-balancear { from { transform: rotate(calc(var(--ang, 12deg) * -1)); } to { transform: rotate(var(--ang, 12deg)); } }
+@keyframes v-latir { from { transform: scale(1); } to { transform: scale(var(--esc, 1.14)); } }
+@keyframes v-aparecer { 0%, 12% { opacity: 0; } 24%, 88% { opacity: 1; } 100% { opacity: 0; } }
+@keyframes v-crecer { 0% { transform: scaleY(0); } 35%, 90% { transform: scaleY(1); } 100% { transform: scaleY(0); } }
+@keyframes v-llenar { 0% { transform: scaleX(0); } 45%, 90% { transform: scaleX(1); } 100% { transform: scaleX(0); } }
+@keyframes v-dibujar { 0% { stroke-dashoffset: 1; } 45%, 90% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: 1; } }
+@keyframes v-parpadear { 0%, 55% { opacity: 1; } 56%, 100% { opacity: 0.2; } }
+@keyframes v-paso { from { transform: rotate(-24deg); } to { transform: rotate(24deg); } }
+@keyframes v-saludo { from { transform: rotate(0deg); } to { transform: rotate(-34deg); } }
+@keyframes v-pasar { 0% { transform: translate(0, 0); opacity: 0; } 12% { opacity: 1; } 80% { opacity: 1; } 100% { transform: translate(var(--dx, 0px), var(--dy, 0px)); opacity: 0; } }
+
+.v-ir { animation: v-ir var(--t, 4s) var(--d, 0s) ease-in-out infinite alternate; }
+.v-ida { animation: v-ir var(--t, 4s) var(--d, 0s) linear infinite; }
+.v-pasar { animation: v-pasar var(--t, 4s) var(--d, 0s) ease-in-out infinite; }
+.v-saltar { animation: v-saltar var(--t, 0.5s) var(--d, 0s) ease-in-out infinite alternate; }
+.v-flotar { animation: v-saltar var(--t, 2.4s) var(--d, 0s) ease-in-out infinite alternate; }
+.v-girar { animation: v-girar var(--t, 6s) var(--d, 0s) linear infinite; }
+.v-balancear { animation: v-balancear var(--t, 1.2s) var(--d, 0s) ease-in-out infinite alternate; }
+.v-latir { animation: v-latir var(--t, 0.9s) var(--d, 0s) ease-in-out infinite alternate; }
+.v-aparecer { animation: v-aparecer var(--t, 5s) var(--d, 0s) ease-in-out infinite both; }
+.v-crecer { animation: v-crecer var(--t, 5s) var(--d, 0s) cubic-bezier(0.2,0,0,1) infinite both; }
+.v-llenar { animation: v-llenar var(--t, 5s) var(--d, 0s) cubic-bezier(0.2,0,0,1) infinite both; }
+.v-dibujar { stroke-dasharray: 1; animation: v-dibujar var(--t, 5s) var(--d, 0s) ease-in-out infinite both; }
+.v-parpadear { animation: v-parpadear var(--t, 1.6s) var(--d, 0s) linear infinite; }
+.v-saludar { animation: v-saludo 0.45s ease-in-out infinite alternate; }
+/* Caminar: se pone en el grupo de la persona (o.clase); mueve piernas y brazos. */
+.v-caminar .v-pierna-a, .v-caminar .v-brazo-d { animation: v-paso 0.42s ease-in-out infinite alternate; }
+.v-caminar .v-pierna-b, .v-caminar .v-brazo-i { animation: v-paso 0.42s ease-in-out infinite alternate-reverse; }
+
+/* Fuera de pantalla, en pausa. Con movimiento reducido, quietas y completas. */
+.vineta:not(.en-vista) * { animation-play-state: paused !important; }
+@media (prefers-reduced-motion: reduce) {
+  .vineta * { animation: none !important; }
+  .v-dibujar { stroke-dasharray: none; }
+}
