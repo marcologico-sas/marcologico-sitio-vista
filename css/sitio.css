@@ -1,9 +1,8 @@
 /* marco Logico · sitio público · estilos base. Colores solo por variables --ml-*.
    Un único esquema a la vez (claro u oscuro); ver css/tema.css. */
 *, *::before, *::after { box-sizing: border-box; }
-html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
-body { margin: 0; font-size: 16px; line-height: 26px; overflow-x: hidden; -webkit-font-smoothing: antialiased; background: var(--ml-paper); color: var(--ml-body-text); transition: background-color 320ms cubic-bezier(0.2,0,0,1), color 320ms cubic-bezier(0.2,0,0,1); }
+html { -webkit-text-size-adjust: 100%; overflow-x: clip; }
+body { margin: 0; font-size: 16px; line-height: 26px; overflow-x: clip; -webkit-font-smoothing: antialiased; background: var(--ml-paper); color: var(--ml-body-text); transition: background-color 320ms cubic-bezier(0.2,0,0,1), color 320ms cubic-bezier(0.2,0,0,1); }
 h1, h2, h3, p, ul, ol, figure, blockquote { margin: 0; }
 ul, ol { padding: 0; list-style: none; }
 img, svg, canvas { display: block; max-width: 100%; }

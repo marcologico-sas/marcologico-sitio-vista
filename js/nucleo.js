@@ -128,9 +128,24 @@
     return mejor;
   }
 
+  /* Enlaces internos con desplazamiento suave. Se hace aquí y no con scroll-behavior en CSS,
+     porque esa propiedad desajusta las mediciones de ScrollTrigger al recargar o redimensionar. */
+  function montarAnclas() {
+    document.addEventListener('click', function (ev) {
+      var a = ev.target.closest ? ev.target.closest('a[href^="#"]') : null;
+      if (!a || a.getAttribute('href').length < 2) return;
+      var destino = document.getElementById(a.getAttribute('href').slice(1));
+      if (!destino) return;
+      ev.preventDefault();
+      window.scrollTo({ top: destino.getBoundingClientRect().top + window.pageYOffset - 64, behavior: mq.matches ? 'auto' : 'smooth' });
+      if (history.replaceState) history.replaceState(null, '', a.getAttribute('href'));
+    });
+  }
+
   function montar() {
     montarTema();
     montarIconos();
+    montarAnclas();
     var nodos = document.querySelectorAll('[data-escena]');
     Array.prototype.forEach.call(nodos, function (el) {
       var def = definiciones[el.getAttribute('data-escena')];

@@ -6,6 +6,7 @@
   var TITULOS = ['La matriz', 'Actividades', 'Componentes', 'Propósito', 'Fin', 'Lógica horizontal'];
   var ETIQUETAS_PEDESTAL = ['Indicador', 'Medio de verificación', 'Supuesto'];
   var RETRASO_COLUMNA = [0, 0.35, 0.7];
+  var ESCALA_PEDESTAL = 1.8;
   var ANGULO_ABIERTA = 80 * Math.PI / 180;
   var OFFSET_CAMARA = new THREE.Vector3(-26, 22, 30);
   var DERECHA = new THREE.Vector3(30, 0, 26).normalize();
@@ -118,7 +119,7 @@
     var xc = xTerraza(i), zc = zTerraza(i), alto = altoTerraza(i);
     var esfera = new THREE.SphereGeometry(0.45, 10, 8);
     for (var t = 0; t < 3; t++) {
-      var xp = xc + (t - 1) * 3, zp = zc + 2.6;
+      var xp = xc + (t - 1) * 4.5, zp = zc + 2.6;
       var grupo = new THREE.Group();
       grupo.position.set(xp, alto, zp);
       grupo.scale.setScalar(0.001);
@@ -140,7 +141,7 @@
       e.columnas.push({ grupo: grupo, retraso: RETRASO_COLUMNA[t], escala: 0.001 });
       if (i === 1) {
         e.etiquetasPedestal.push(ML.rotulo(e.rotulos, ETIQUETAS_PEDESTAL[t]));
-        e.puntosPedestal.push(new THREE.Vector3(xp, alto + 1.9, zp));
+        e.puntosPedestal.push(new THREE.Vector3(xp, alto + 3.6, zp));
       }
     }
   }
@@ -226,6 +227,7 @@
     var i;
     for (i = 0; i < 4; i++) construirTerraza(e, i);
     for (i = 0; i < 3; i++) construirEscalera(e, i);
+    for (i = 0; i < 4; i++) construirPedestales(e, i);
     construirGestora(e);
 
     window.addEventListener('resize', function () {
@@ -256,8 +258,11 @@
     var general = paso === 0 || paso === 5;
     var destino = new THREE.Vector3();
     var Hd;
-    if (general) { destino.set(13.5, 6, -10.5); Hd = H * 1.25; }
+    if (general) { destino.set(13.5, 8, -10.5); Hd = H * 1.45; }
     else { destino.set(nivel * 9, 3 * (nivel + 1) + 1, -nivel * 7); Hd = H; }
+    /* En pantallas verticales el ancho visible manda: se abre el encuadre para que quepa la terraza. */
+    var asp = e.canvas.clientHeight > 0 ? e.canvas.clientWidth / e.canvas.clientHeight : 1;
+    if (asp < 1) Hd = Hd * 0.62 / Math.max(asp, 0.5);
     if (W >= 1280) destino.addScaledVector(DERECHA, 7);
     else destino.y -= 5;
     var r = ML.reducir ? 1 : 0.07;
@@ -307,7 +312,7 @@
     /* Pedestales del paso 5, escalonados. */
     for (i = 0; i < e.columnas.length; i++) {
       C = e.columnas[i];
-      var obj = (paso === 5 && (reducir || t - e.t5 >= C.retraso)) ? 1 : 0.001;
+      var obj = (paso === 5 && (reducir || t - e.t5 >= C.retraso)) ? ESCALA_PEDESTAL : 0.001;
       C.escala = ML.lerp(C.escala, obj, reducir ? 1 : 0.1);
       if (Math.abs(C.escala - obj) < 0.001) C.escala = obj;
       C.grupo.scale.setScalar(Math.max(0.001, C.escala));
